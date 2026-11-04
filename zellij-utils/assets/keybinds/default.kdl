@@ -41,6 +41,9 @@ keybinds {
         bind "a" { NewFloatingPane; SwitchToMode "Normal"; }
         bind "d" { NewPane "Down"; SwitchToMode "Normal"; }
         bind "r" { NewPane "Right"; SwitchToMode "Normal"; }
+
+        bind "+" { NewPane "Up"; NewPane "Left"; MoveFocus "Up"; NewPane "Left"; SwitchToMode "Normal"; }
+
         bind "s" { NewPane "stacked"; SwitchToMode "Normal"; }
         bind "x" { CloseFocus; SwitchToMode "Normal"; }
         bind "f" { ToggleFocusFullscreen; SwitchToMode "Normal"; }

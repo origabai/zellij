@@ -746,6 +746,7 @@ impl TiledPanes {
         self.reset_boundaries();
     }
     pub fn can_split_pane_horizontally(&mut self, client_id: ClientId) -> bool {
+        return true;
         match self.active_panes.get(&client_id).copied() {
             Some(active_pane_id) => self.can_split_pane_id_horizontally(active_pane_id),
             None => false,
@@ -775,6 +776,7 @@ impl TiledPanes {
         false
     }
     pub fn can_split_pane_vertically(&mut self, client_id: ClientId) -> bool {
+        return true;
         match self.active_panes.get(&client_id).copied() {
             Some(active_pane_id) => self.can_split_pane_id_vertically(active_pane_id),
             None => false,
